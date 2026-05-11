@@ -1,0 +1,16 @@
+{
+	"name": "ds_postgres_metadata",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "metadata_postgres",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": [],
+		"typeProperties": {
+			"schema": "public",
+			"table": "metadata_postgres"
+		}
+	}
+}

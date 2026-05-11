@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "projectadf1423"
+		},
+		"ls_adls2_accountKey": {
+			"value": ""
+		},
+		"ls_postgres_password": {
+			"value": ""
+		},
+		"ls_postgres_metada_password": {
+			"value": ""
+		},
+		"ls_adls2_properties_typeProperties_url": {
+			"value": "https://storeaccstudy1423.dfs.core.windows.net/"
+		},
+		"ls_postgres_properties_typeProperties_server": {
+			"value": "159.223.187.110"
+		},
+		"ls_postgres_properties_typeProperties_database": {
+			"value": "novadrive"
+		},
+		"ls_postgres_properties_typeProperties_username": {
+			"value": "etlreadonly"
+		},
+		"ls_postgres_metada_properties_typeProperties_server": {
+			"value": "aws-0-eu-west-1.pooler.supabase.com"
+		},
+		"ls_postgres_metada_properties_typeProperties_database": {
+			"value": "postgres"
+		},
+		"ls_postgres_metada_properties_typeProperties_username": {
+			"value": "postgres.eyvvwuuuumntraiydngn"
+		},
+		"tr_pl_postgres_properties_pl_postgres_ingestion_parameters_pipeline_name": {
+			"value": "pl_postgres_ingestion"
+		}
+	}
+}
