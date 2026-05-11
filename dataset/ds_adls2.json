@@ -1,0 +1,44 @@
+{
+	"name": "ds_adls2",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_adls2",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_table_name": {
+				"type": "string"
+			},
+			"p_year": {
+				"type": "string"
+			},
+			"p_month": {
+				"type": "string"
+			},
+			"p_day": {
+				"type": "string"
+			},
+			"p_file_name": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@{dataset().p_file_name}",
+					"type": "Expression"
+				},
+				"folderPath": {
+					"value": "@{dataset().p_table_name}/@{dataset().p_year}/@{dataset().p_month}/@{dataset().p_day}",
+					"type": "Expression"
+				},
+				"fileSystem": "postgresql-landing"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}

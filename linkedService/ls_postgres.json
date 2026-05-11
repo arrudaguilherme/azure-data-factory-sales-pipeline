@@ -1,0 +1,25 @@
+{
+	"name": "ls_postgres",
+	"properties": {
+		"annotations": [],
+		"type": "PostgreSqlV2",
+		"typeProperties": {
+			"server": "159.223.187.110",
+			"port": 5432,
+			"database": "novadrive",
+			"username": "etlreadonly",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_azure_key_vault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "novadrive-access-key",
+				"secretVersion": "585e868b8c234d72a517ef8ec9827653"
+			},
+			"sslMode": 2,
+			"authenticationType": "Basic"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/linkedservices"
+}

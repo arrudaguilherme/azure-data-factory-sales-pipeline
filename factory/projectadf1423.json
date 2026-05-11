@@ -1,0 +1,15 @@
+{
+	"name": "projectadf1423",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "352af1b4-0272-43eb-8db7-8e1a938f0294",
+		"tenantId": "273425db-c314-459a-8f96-385f4289f3e1"
+	}
+}

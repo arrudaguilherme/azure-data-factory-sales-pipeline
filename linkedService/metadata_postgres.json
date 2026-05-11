@@ -1,0 +1,25 @@
+{
+	"name": "metadata_postgres",
+	"properties": {
+		"annotations": [],
+		"type": "PostgreSqlV2",
+		"typeProperties": {
+			"server": "aws-0-eu-west-1.pooler.supabase.com",
+			"port": 5432,
+			"database": "postgres",
+			"username": "postgres.eyvvwuuuumntraiydngn",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_azure_key_vault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "postgres-metadata-access-key",
+				"secretVersion": "36cf82184802444c82d1f7debceac1d4"
+			},
+			"sslMode": 2,
+			"authenticationType": "Basic"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/linkedservices"
+}

@@ -1,0 +1,27 @@
+{
+	"name": "tr_postgres_ingestion_pipeline",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pl_postgres_ingestion",
+					"type": "PipelineReference"
+				},
+				"parameters": {
+					"pipeline_name": "pl_postgres_ingestion"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Hour",
+				"interval": 12,
+				"startTime": "2026-05-07T23:00:00",
+				"timeZone": "W. Europe Standard Time"
+			}
+		}
+	}
+}
